@@ -12,7 +12,7 @@
         <span class="text-premium-gold-500 font-bold uppercase tracking-[0.4em] text-xs">A Voz de Quem Confia</span>
         <h2 class="text-5xl md:text-7xl font-serif font-black text-premium-cream-100 italic">Avaliações</h2>
         <p class="text-premium-cream-400 text-lg md:text-xl max-w-2xl mx-auto font-light leading-relaxed italic">
-          O que nossos clientes dizem sobre a experiência Alex Barbearia. A satisfação em cada detalhe.
+          O que nossos clientes dizem sobre a experiência Barbearia Cauê Du’corte. A satisfação em cada detalhe.
         </p>
       </div>
 
@@ -107,12 +107,12 @@ const reviews = [
   { 
     name: 'Ricardo Santos', 
     date: 'HÁ 2 SEMANAS',
-    text: 'A melhor experiência que já tive em uma barbearia. O Alex é extremamente detalhista e o ambiente é de altíssimo nível. Recomendo o Royal Combo.'
+    text: 'A melhor experiência que já tive em uma barbearia. O Cauê é extremamente detalhista e o ambiente é de altíssimo nível. Recomendo o Royal Combo.'
   },
   { 
     name: 'Gabriel Lima', 
     date: 'HÁ 1 MÊS',
-    text: 'Procurei por anos um barbeiro que entendesse o meu estilo. Encontrei no Alex o profissional perfeito. O corte fade é impecável.'
+    text: 'Procurei por anos um barbeiro que entendesse o meu estilo. Encontrei no Cauê o profissional perfeito. O corte fade é impecável.'
   },
   { 
     name: 'Marcos Oliveira', 
@@ -122,7 +122,7 @@ const reviews = [
   { 
     name: 'Felipe André', 
     date: 'HÁ 1 MÊS',
-    text: 'Ambiente premium de verdade. É visível o cuidado com cada ferramenta e o carinho com o cliente. Alex é um artista.'
+    text: 'Ambiente premium de verdade. É visível o cuidado com cada ferramenta e o carinho com o cliente. Cauê é um artista.'
   },
 ]
 

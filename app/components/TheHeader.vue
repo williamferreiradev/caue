@@ -14,7 +14,7 @@
           <span class="text-premium-charcoal-900 font-serif font-black text-xl italic leading-none">B</span>
         </div>
         <div class="hidden sm:block">
-          <span class="block text-premium-gold-500 font-serif font-bold text-lg leading-tight tracking-tighter uppercase">Alex</span>
+          <span class="block text-premium-gold-500 font-serif font-bold text-lg leading-tight tracking-tighter uppercase">Cauê Du’corte</span>
           <span class="block text-premium-cream-500 font-light text-[10px] tracking-[0.3em] uppercase opacity-70">Barbearia Premium</span>
         </div>
       </NuxtLink>
@@ -43,7 +43,7 @@
       <!-- CTA Button -->
       <div class="flex items-center space-x-4">
         <a 
-          href="https://wa.me/5500000000000" 
+          href="https://wa.me/5561993127711" 
           target="_blank"
           class="hidden sm:flex items-center px-6 py-2.5 bg-premium-gold-500 text-premium-charcoal-900 text-xs font-black uppercase tracking-widest hover:bg-premium-gold-400 transition-all duration-300 active:scale-95 shadow-lg shadow-premium-gold-500/10"
         >
@@ -89,7 +89,7 @@
             <div class="w-16 h-16 bg-premium-gold-500 rounded-2xl flex items-center justify-center shadow-2xl shadow-premium-gold-500/20">
               <span class="text-premium-charcoal-900 font-serif font-black text-3xl italic leading-none">B</span>
             </div>
-            <p class="text-premium-gold-500 font-serif font-black text-2xl uppercase tracking-tighter">Alex Barbearia</p>
+            <p class="text-premium-gold-500 font-serif font-black text-2xl uppercase tracking-tighter">Barbearia Cauê Du’corte</p>
           </div>
 
           <!-- Links -->
@@ -113,7 +113,7 @@
           <!-- Socials/CTA -->
           <div class="relative z-10 flex flex-col items-center space-y-6 pt-8 border-t border-white/5 w-full max-w-[200px]">
             <a 
-              href="https://wa.me/5500000000000" 
+              href="https://wa.me/5561993127711" 
               target="_blank"
               class="w-full text-center py-4 bg-premium-gold-500 text-premium-charcoal-900 font-black uppercase tracking-widest text-sm shadow-2xl shadow-premium-gold-500/20"
             >

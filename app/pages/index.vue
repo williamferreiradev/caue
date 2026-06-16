@@ -6,7 +6,7 @@
     <!-- Seção Portfolio -->
     <ThePortfolio />
 
-    <!-- Seção Sobre Alex -->
+    <!-- Seção Sobre -->
     <TheAbout />
 
     <!-- Seção de Avaliações -->

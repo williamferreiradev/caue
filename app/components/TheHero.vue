@@ -14,7 +14,7 @@
             Tradição & Estilo
           </span>
           <h2 class="text-premium-cream-100 font-serif text-xl md:text-2xl font-light italic">
-            Bem-vindo à Alex Barbearia
+            Bem-vindo à Barbearia Cauê Du’corte
           </h2>
           <h1 class="text-5xl md:text-7xl lg:text-8xl font-serif font-black text-premium-cream-100 leading-[0.9] tracking-tighter">
             Ousadia em <br/>
@@ -53,7 +53,7 @@
         <div class="relative aspect-[4/5] overflow-hidden shadow-2xl">
           <div class="absolute inset-0 bg-gradient-to-t from-premium-charcoal-900 via-transparent to-transparent z-10 opacity-60"></div>
           <img 
-            src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?q=80&w=2070&auto=format&fit=crop" 
+            src="/WhatsApp Image 2026-06-16 at 10.53.44 (2).jpeg" 
             alt="Barbeiro profissional" 
             class="w-full h-full object-cover grayscale-[20%] group-hover:scale-110 transition-transform duration-1000"
           />

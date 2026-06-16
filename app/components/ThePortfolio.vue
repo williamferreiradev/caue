@@ -72,7 +72,7 @@
       <div class="text-center mt-20">
         <p class="text-premium-cream-500/50 text-sm italic mb-8 uppercase tracking-widest">Gostou de algum estilo em particular?</p>
         <a 
-          href="https://wa.me/5500000000000" 
+          href="https://wa.me/5561993127711" 
           target="_blank"
           class="inline-flex items-center px-12 py-5 bg-premium-gold-500 text-premium-charcoal-900 font-serif font-black text-xl italic hover:bg-premium-gold-400 transition-all active:scale-95 shadow-2xl shadow-premium-gold-500/20"
         >
@@ -98,12 +98,17 @@ const categories = [
 ]
 
 const items = [
-  { id: 1, category: 'cabelo', title: 'Fade Moderno', image: 'https://images.unsplash.com/photo-1621605815841-2dddbaa9f74a?q=80&w=2070' },
-  { id: 2, category: 'barba', title: 'Barba Esculpida', image: 'https://images.unsplash.com/photo-1599351431247-f579338389b1?q=80&w=2070' },
-  { id: 3, category: 'pigmentacao', title: 'Perfil Alinhado', image: 'https://images.unsplash.com/photo-1542385151-efd9000785a0?q=80&w=2070' },
-  { id: 4, category: 'cabelo', title: 'Pompadour Classic', image: 'https://images.unsplash.com/photo-1593702295094-172c69a1544a?q=80&w=2070' },
-  { id: 5, category: 'infantil', title: 'Corte Kids', image: 'https://images.unsplash.com/photo-1605497715067-91361e02c5bc?q=80&w=2070' },
-  { id: 6, category: 'combo', title: 'The Royal Treatment', image: 'https://images.unsplash.com/photo-1503951914875-452162b0f3f1?q=80&w=2070' },
+  { id: 1, category: 'cabelo', title: 'Fade Moderno', image: '/WhatsApp Image 2026-06-16 at 10.53.43 (1).jpeg' },
+  { id: 2, category: 'barba', title: 'Barba Esculpida', image: '/WhatsApp Image 2026-06-16 at 10.53.43 (2).jpeg' },
+  { id: 3, category: 'pigmentacao', title: 'Perfil Alinhado', image: '/WhatsApp Image 2026-06-16 at 10.53.43 (3).jpeg' },
+  { id: 4, category: 'cabelo', title: 'Pompadour Classic', image: '/WhatsApp Image 2026-06-16 at 10.53.43.jpeg' },
+  { id: 5, category: 'infantil', title: 'Corte Kids', image: '/WhatsApp Image 2026-06-16 at 10.53.44 (1).jpeg' },
+  { id: 6, category: 'combo', title: 'The Royal Treatment', image: '/WhatsApp Image 2026-06-16 at 10.53.44.jpeg' },
+  { id: 7, category: 'cabelo', title: 'Estilo Premium', image: '/718220925_1030341799942873_1848742681283827947_n.jpg' },
+  { id: 8, category: 'barba', title: 'Design de Barba', image: '/719938712_1025336203265842_1030973012568255141_n.jpg' },
+  { id: 9, category: 'pigmentacao', title: 'Acabamento Perfeito', image: '/720248295_887396887731795_279261923510372831_n.jpg' },
+  { id: 10, category: 'cabelo', title: 'Corte Clássico', image: '/723153660_1022738973462388_1003816284091814662_n.jpg' },
+  { id: 11, category: 'combo', title: 'Transformação', image: '/WhatsApp Image 2026-06-16 at 10.53.44 (2).jpeg' },
 ]
 
 const filteredItems = computed(() => {

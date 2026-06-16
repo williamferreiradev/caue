@@ -8,7 +8,7 @@
             <div class="w-8 h-8 bg-premium-gold-500 rounded flex items-center justify-center">
               <span class="text-premium-charcoal-900 font-serif font-black text-lg italic leading-none">B</span>
             </div>
-            <span class="text-premium-gold-500 font-serif font-bold text-xl uppercase tracking-tighter">Alex Barbearia</span>
+            <span class="text-premium-gold-500 font-serif font-bold text-xl uppercase tracking-tighter">Barbearia Cauê Du’corte</span>
           </div>
           <p class="text-premium-cream-100/50 text-sm leading-relaxed max-w-xs italic">
             "A arte da barbearia tradicional encontra o luxo moderno. Onde cada detalhe é esculpido com precisão."
@@ -66,7 +66,7 @@
               <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-premium-gold-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h2.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
               </svg>
-              <span class="text-premium-cream-100/70">(11) 99999-0000</span>
+              <span class="text-premium-cream-100/70">+55 61 99312-7711</span>
             </li>
           </ul>
         </div>
@@ -75,7 +75,7 @@
       <!-- Copyright -->
       <div class="border-t border-white/5 pt-10 flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
         <p class="text-[10px] text-premium-cream-100/30 uppercase tracking-[0.3em]">
-          &copy; 2026 Alex Barbearia. Todos os direitos reservados.
+          &copy; 2026 Barbearia Cauê Du’corte. Todos os direitos reservados.
         </p>
         <p class="text-[10px] text-premium-gold-500/50 uppercase tracking-[0.3em]">
           Powered by Premium Design Unit

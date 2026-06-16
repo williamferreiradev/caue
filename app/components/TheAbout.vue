@@ -16,19 +16,19 @@
 
         <div class="space-y-6 text-premium-cream-400 text-lg leading-relaxed font-light italic">
           <p>
-            Olá, eu sou o <span class="text-premium-gold-500 font-bold uppercase tracking-widest not-italic">Alex</span>. Minha jornada na barbearia começou não apenas como um ofício, mas como uma paixão por transformar a autoestima de cada homem que se senta em minha cadeira.
+            Olá, eu sou o <span class="text-premium-gold-500 font-bold uppercase tracking-widest not-italic">Cauê Du’corte</span>. Minha jornada na barbearia começou não apenas como um ofício, mas como uma paixão por transformar a autoestima de cada homem que se senta em minha cadeira.
           </p>
           <p>
             Com mais de uma década de experiência, especializei-me em técnicas que unem a precisão da velha guarda ao estilo arrojado do design contemporâneo. Para mim, barbearia é sobre detalhes, conexão e, acima de tudo, arte.
           </p>
           <p>
-            Na Alex Barbearia, não entregamos apenas cortes; entregamos uma experiência premium onde você é o protagonista. Venha descobrir o seu melhor visual.
+            Na Barbearia Cauê Du’corte, não entregamos apenas cortes; entregamos uma experiência premium onde você é o protagonista. Venha descobrir o seu melhor visual.
           </p>
         </div>
 
         <div class="pt-6">
           <a 
-            href="https://wa.me/5500000000000" 
+            href="https://wa.me/5561993127711" 
             target="_blank"
             class="group relative inline-flex items-center px-10 py-5 bg-white/5 border border-premium-gold-900/30 overflow-hidden transition-all hover:border-premium-gold-500/50"
           >
@@ -53,14 +53,14 @@
           <div class="space-y-4">
             <div class="aspect-[3/4] overflow-hidden shadow-2xl grayscale hover:grayscale-0 transition-all duration-700">
               <img 
-                src="https://images.unsplash.com/photo-1593702295094-172c69a1544a?q=80&w=2070" 
-                alt="Alex em ação" 
+                src="/WhatsApp Image 2026-06-16 at 10.53.44 (2).jpeg" 
+                alt="Cauê Du’corte em ação" 
                 class="w-full h-full object-cover hover:scale-110 transition-transform duration-1000"
               />
             </div>
             <div class="aspect-square overflow-hidden shadow-2xl grayscale hover:grayscale-0 transition-all duration-700">
               <img 
-                src="https://images.unsplash.com/photo-1542385151-efd9000785a0?q=80&w=2070" 
+                src="/WhatsApp Image 2026-06-16 at 10.53.44 (2).jpeg" 
                 alt="Detalhes do corte" 
                 class="w-full h-full object-cover hover:scale-110 transition-transform duration-1000"
               />
@@ -69,15 +69,15 @@
           <div class="pt-8 space-y-4">
             <div class="aspect-square overflow-hidden shadow-2xl grayscale hover:grayscale-0 transition-all duration-700">
               <img 
-                src="https://images.unsplash.com/photo-1512690196222-7c7d974e493c?q=80&w=2070" 
-                alt="Ambiente Alex Barbearia" 
+                src="/WhatsApp Image 2026-06-16 at 10.53.44 (2).jpeg" 
+                alt="Ambiente Barbearia Cauê Du’corte" 
                 class="w-full h-full object-cover hover:scale-110 transition-transform duration-1000"
               />
             </div>
             <div class="aspect-[3/4] overflow-hidden shadow-2xl grayscale hover:grayscale-0 transition-all duration-700">
               <img 
-                src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?q=80&w=2070" 
-                alt="Alex Finalizando" 
+                src="/WhatsApp Image 2026-06-16 at 10.53.44 (2).jpeg" 
+                alt="Cauê Du’corte Finalizando" 
                 class="w-full h-full object-cover hover:scale-110 transition-transform duration-1000"
               />
             </div>
@@ -86,7 +86,7 @@
 
         <!-- Signature/Logo Floating -->
         <div class="absolute -bottom-6 -left-6 bg-premium-gold-500 p-6 shadow-2xl">
-          <p class="text-premium-charcoal-900 font-serif font-black text-xl italic uppercase tracking-tighter">Alex Barbearia</p>
+          <p class="text-premium-charcoal-900 font-serif font-black text-xl italic uppercase tracking-tighter">Barbearia Cauê Du’corte</p>
           <p class="text-premium-charcoal-900 text-[8px] font-bold uppercase tracking-[0.2em] opacity-80">Qualidade Inabalável</p>
         </div>
       </div>

@@ -10,60 +10,8 @@
       <!-- Layout Grid -->
       <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-24 items-start mb-20">
         
-        <!-- Left: Form -->
-        <div class="bg-white/5 border border-white/10 p-8 md:p-12 space-y-8 backdrop-blur-sm">
-          <div class="space-y-4">
-            <h3 class="text-3xl font-serif font-bold text-premium-cream-100 italic">Envie uma Mensagem</h3>
-            <p class="text-premium-cream-400 font-light italic text-sm">Preencha o formulário abaixo e entraremos em contato o mais breve possível.</p>
-          </div>
-
-          <form @submit.prevent="handleSubmit" class="space-y-6">
-            <div class="space-y-2">
-              <label class="text-[10px] uppercase tracking-[0.3em] text-premium-gold-500 font-bold">Nome Completo</label>
-              <input 
-                type="text" 
-                placeholder="Ex: Carlos Silva"
-                class="w-full bg-premium-charcoal-900 border border-white/10 py-4 px-6 text-premium-cream-100 placeholder:text-white/20 focus:border-premium-gold-500/50 focus:outline-none transition-colors italic"
-              />
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-              <div class="space-y-2">
-                <label class="text-[10px] uppercase tracking-[0.3em] text-premium-gold-500 font-bold">WhatsApp / Telefone</label>
-                <input 
-                  type="tel" 
-                  placeholder="(00) 00000-0000"
-                  class="w-full bg-premium-charcoal-900 border border-white/10 py-4 px-6 text-premium-cream-100 placeholder:text-white/20 focus:border-premium-gold-500/50 focus:outline-none transition-colors italic"
-                />
-              </div>
-              <div class="space-y-2">
-                <label class="text-[10px] uppercase tracking-[0.3em] text-premium-gold-500 font-bold">Serviço de Interesse</label>
-                <select class="w-full bg-premium-charcoal-900 border border-white/10 py-4 px-6 text-premium-cream-100 focus:border-premium-gold-500/50 focus:outline-none transition-colors italic appearance-none">
-                  <option>Corte de Cabelo</option>
-                  <option>Barba Profissional</option>
-                  <option>Combo Royal</option>
-                  <option>Pigmentação</option>
-                </select>
-              </div>
-            </div>
-
-            <div class="space-y-2">
-              <label class="text-[10px] uppercase tracking-[0.3em] text-premium-gold-500 font-bold">Sua Mensagem</label>
-              <textarea 
-                rows="4"
-                placeholder="Como podemos te ajudar?"
-                class="w-full bg-premium-charcoal-900 border border-white/10 py-4 px-6 text-premium-cream-100 placeholder:text-white/20 focus:border-premium-gold-500/50 focus:outline-none transition-colors italic resize-none"
-              ></textarea>
-            </div>
-
-            <button class="w-full bg-premium-gold-500 text-premium-charcoal-900 py-5 font-bold uppercase tracking-[0.2em] hover:bg-premium-gold-400 transition-all active:scale-[0.98] shadow-2xl shadow-premium-gold-500/20">
-              Enviar Mensagem agora
-            </button>
-          </form>
-        </div>
-
-        <!-- Right: Content & Info -->
-        <div class="space-y-12">
+        <!-- Left: Content & Info -->
+        <div class="space-y-12 bg-white/5 border border-white/10 p-8 md:p-12 backdrop-blur-sm">
           <div class="space-y-6">
             <span class="text-premium-gold-500 font-bold uppercase tracking-[0.4em] text-xs">Onde a Mágica Acontece</span>
             <h2 class="text-5xl md:text-7xl font-serif font-black text-premium-cream-100 italic">Contato</h2>
@@ -82,7 +30,7 @@
               </div>
               <div>
                 <h4 class="text-premium-cream-100 font-bold uppercase tracking-widest text-xs mb-1">Nosso Endereço</h4>
-                <p class="text-premium-cream-400 font-light italic">Av. Principal das Barbas, 123 - Centro<br/>Alex Town - AT</p>
+                <p class="text-premium-cream-400 font-light italic">Av. Principal das Barbas, 123 - Centro<br/>Brasília - DF</p>
               </div>
             </div>
 
@@ -102,7 +50,7 @@
           <div class="pt-8 border-t border-white/5 space-y-6">
             <p class="text-premium-gold-500 font-bold uppercase tracking-[0.2em] text-[10px]">Prefere Agilidade?</p>
             <a 
-              href="https://wa.me/5500000000000" 
+              href="https://wa.me/5561993127711" 
               target="_blank"
               class="inline-flex items-center text-premium-cream-100 hover:text-premium-gold-500 transition-colors group"
             >
@@ -117,6 +65,15 @@
               </div>
             </a>
           </div>
+        </div>
+
+        <!-- Right: Photo -->
+        <div class="relative aspect-square md:aspect-[4/5] overflow-hidden shadow-2xl border border-white/10 group">
+          <img 
+            src="/barbearia.jpg" 
+            alt="Ambiente Barbearia" 
+            class="w-full h-full object-cover grayscale-[20%] group-hover:scale-105 group-hover:grayscale-0 transition-all duration-1000"
+          />
         </div>
       </div>
 
@@ -138,8 +95,4 @@
 </template>
 
 <script setup>
-const handleSubmit = () => {
-  // Simulação de envio
-  alert('Mensagem enviada com sucesso! Alex entrará em contato em breve.')
-}
 </script>
